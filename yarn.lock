@@ -1144,10 +1144,10 @@ negotiator@~0.6.4:
   resolved "https://registry.npmjs.org/negotiator/-/negotiator-0.6.4.tgz"
   integrity sha512-myRT3DiWPHqho5PrJaIRyaMv2kgYf0mUVgBNOYMuCH5Ki1yEiQaf/ZJuQ62nvpc44wL5WDbTX7yGJi1Neevw8w==
 
-node-cron@*, node-cron@^4.6.2:
-  version "4.6.2"
-  resolved "https://registry.yarnpkg.com/node-cron/-/node-cron-4.6.2.tgz#fe04c97b89451d1af64256bc83e0461d4ac9ad2c"
-  integrity sha512-PWXJcZTIhLWupuQshh7rquSVzgMzadr5TJ/wzFL1AjX9xwrD3GuxjULoISReh36ie++LCkQg7EtTJBAdpwoNrg==
+node-cron@*, node-cron@^4.7.0:
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/node-cron/-/node-cron-4.7.0.tgz#1e9d5db6edae2f1d4fdfe6fd4d490d2d5eb4227d"
+  integrity sha512-5VidKgKMA0+88wqrMgR+wKddlLdiv8KyCyJf4oRjPpFvrPtXmqGHgRsKdE33FFyLpbB1U8Vl2kbii4I2aJs4Ew==
 
 object-assign@^4:
   version "4.1.1"
